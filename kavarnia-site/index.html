@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Noir & Crema — кав’ярня в Одесі</title>
+<meta name="claude:search" content="Одностраничный сайт премиальной кав’ярні Noir & Crema в Одесі: меню з фільтром, конструктор добавок до напоїв, переваги, контакти та 404. Мінімалістичний теплий дизайн, українською. Схожий на лендінг specialty-кофейні.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&subset=cyrillic,latin&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hd"><div class="wrap nav">
+  <a href="#home" class="logo">Noir &amp; Crema</a>
+  <nav id="nav"><a href="#about">Про нас</a><a href="#menu">Меню</a><a href="#addons">Добавки</a><a href="#why">Переваги</a><a href="#contacts">Контакти</a></nav>
+  <button class="burger" id="bg" aria-label="Меню"><i></i><i></i></button>
+</div></header>
+
+<main id="main">
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <span class="eyebrow" style="color:#e3b98a">Specialty coffee · Одеса</span>
+    <h1>Кава, що<br><em>розповідає історію</em></h1>
+    <p>Свіжообсмажені зерна, повільні ранки та простір, де хочеться залишитись трохи довше.</p>
+    <div class="row"><a href="#menu" class="btn">Переглянути меню →</a><a href="#contacts" class="btn ghost">Як нас знайти</a></div>
+  </div>
+  <div class="badge"><b>08:00 — 22:00</b>щодня · вул. Дерибасівська, 14</div>
+</section>
+
+<section id="about"><div class="wrap about">
+  <div class="frames rv">
+    <div class="ph a" data-c="Кава" data-img=""><span>☕</span></div>
+    <div class="ph b" data-c="Холодні" data-img=""><span>🫘</span></div>
+  </div>
+  <div class="rv">
+    <span class="eyebrow">Про нас</span>
+    <h2>Місце, де час<br>сповільнюється</h2>
+    <p class="lead">Noir &amp; Crema народилась у серці Одеси з любові до чесної кави. Ми працюємо з невеликими обсмажчиками, самі підбираємо профіль кожного лоту й готуємо напої так, як їх задумав фермер — без поспіху та компромісів.</p>
+    <p class="lead" style="margin-top:14px">Теплі матеріали, м’яке світло та тиша між розмовами — усе, щоб ваша чашка стала маленькою подією дня.</p>
+    <div class="stats"><div><b>2019</b><small>рік заснування</small></div><div><b>12</b><small>сортів зерна</small></div><div><b>40+</b><small>позицій у меню</small></div></div>
+  </div>
+</div></section>
+
+<section id="menu" class="alt"><div class="wrap">
+  <div class="rv"><nav class="crumbs" id="crumbs" style="display:block;position:static;transform:none;box-shadow:none;padding:0;width:auto;background:none"></nav>
+  <span class="eyebrow">Наше меню</span><h2>Обирайте за настроєм</h2></div>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="addons"><div class="wrap">
+  <div class="rv"><span class="eyebrow">Добавки</span><h2>Зробіть напій своїм</h2>
+  <p class="lead">Оберіть напій та додайте сиропи, рослинне молоко, додатковий еспресо, вершки чи топінги. Натисніть ще раз — і добавку буде прибрано.</p></div>
+  <div class="build rv">
+    <div class="panel" id="panel"><h3>Напій</h3><select id="sel"></select></div>
+    <div class="panel sum"><h3>Ваше замовлення</h3><ul id="lst"></ul><div class="tot"><span>Разом</span><b id="tot">0 ₴</b></div><button class="btn" id="add" style="width:100%;justify-content:center">Додати до замовлення</button></div>
+  </div>
+</div></section>
+
+<section id="why" class="alt"><div class="wrap">
+  <div class="rv"><span class="eyebrow">Переваги</span><h2>Чому нас люблять</h2></div>
+  <div class="why rv">
+    <div><b>01</b><h3>Свіже обсмаження</h3><p>Зерно надходить від локальних обсмажчиків щотижня — лише свіжі партії.</p></div>
+    <div><b>02</b><h3>Досвідчені бариста</h3><p>Команда з сертифікатами SCA щодня калібрує помел та екстракцію.</p></div>
+    <div><b>03</b><h3>Затишна атмосфера</h3><p>Тепле світло, натуральні матеріали та простір для роботи й розмов.</p></div>
+    <div><b>04</b><h3>Дбайливо до планети</h3><p>Рослинне молоко за доступною ціною, а з власною чашкою — мінус 10 ₴.</p></div>
+  </div>
+</div></section>
+
+<section id="contacts"><div class="wrap">
+  <div class="rv"><span class="eyebrow">Контакти</span><h2>Чекаємо на вас</h2></div>
+  <div class="contacts rv">
+    <div class="info"><dl>
+      <div><dt>Адреса</dt><dd>м. Одеса, вул. Дерибасівська, 14<br>65026, Україна</dd></div>
+      <div><dt>Графік роботи</dt><dd class="hrs"><span>Пн — Пт</span><span>08:00 — 22:00</span><span>Сб — Нд</span><span>09:00 — 23:00</span></dd></div>
+      <div><dt>Телефон</dt><dd><a href="tel:+380487000000">+38 (048) 700-00-00</a></dd></div>
+    </dl></div>
+    <div class="map">
+      <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-label="Карта розташування">
+        <rect width="600" height="420" fill="var(--bg2)"/>
+        <g stroke="var(--line)" stroke-width="14" fill="none" stroke-linecap="round"><path d="M-10 120H610M-10 300H610M110-10V430M300-10V430M480-10V430"/><path d="M-10 380L610 40" stroke-width="22"/></g>
+        <g fill="var(--accent)" opacity=".16"><rect x="130" y="140" width="150" height="140" rx="16"/><rect x="320" y="140" width="140" height="140" rx="16"/><circle cx="530" cy="60" r="44"/></g>
+        <g class="pin"><circle cx="300" cy="210" r="34" fill="var(--accent)" opacity=".22"/><path d="M300 170a24 24 0 0 1 24 24c0 20-24 46-24 46s-24-26-24-46a24 24 0 0 1 24-24z" fill="var(--accent)"/><circle cx="300" cy="194" r="9" fill="var(--card)"/></g>
+      </svg>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Одеса+Дерибасівська+14">Відкрити в Google Maps ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="ft">
+    <div><a href="#home" class="logo">Noir &amp; Crema</a><small>Кав’ярня в серці Одеси</small></div>
+    <div class="fl"><a href="#about">Про нас</a><a href="#menu">Меню</a><a href="#addons">Добавки</a><a href="#contacts">Контакти</a></div>
+    <ul><li><a target="_blank" rel="noopener" href="https://instagram.com" aria-label="Instagram">Ig</a></li><li><a target="_blank" rel="noopener" href="https://facebook.com" aria-label="Facebook">Fb</a></li><li><a target="_blank" rel="noopener" href="https://t.me" aria-label="Telegram">Tg</a></li></ul>
+  </div>
+  <div class="cp">© 2026 Noir &amp; Crema. Усі права захищено.</div>
+</div></footer>
+</main>
+
+<div id="nf"><div>
+  <nav class="crumbs" style="display:block;position:static;transform:none;box-shadow:none;padding:0;width:auto;background:none;margin-bottom:10px"><a href="#home">Головна</a><span>/</span>Сторінку не знайдено</nav>
+  <div class="n">404</div><h2>Ой, тут порожньо</h2>
+  <p>Схоже, цієї сторінки не існує — можливо, вона випарувалась разом з ароматом кави.</p>
+  <a href="#home" class="btn">← На головну</a>
+</div></div>
+<div id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
